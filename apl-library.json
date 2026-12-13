@@ -1,0 +1,20 @@
+{
+  "name": "pyexcel_ods",
+  "package": "pyexcel-ods",
+  "version": "1.0.0",
+  "title": "مكتبة pyexcel_ods للغة APL",
+  "description": "مكتبة pyexcel_ods للغة APL. كلمات عربية للغة APL تلف حزمة pyexcel_ods.",
+  "entry": "pyexcel_ods_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyexcel-ods"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyexcel_ods"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyexcel_ods"
+}
