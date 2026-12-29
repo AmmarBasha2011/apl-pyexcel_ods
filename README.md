@@ -1,3 +1,5 @@
+Last updated: 2026-12-13
+
 # مكتبة pyexcel_ods للغة APL
 
 مكتبة pyexcel_ods للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyexcel_ods`.
